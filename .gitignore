@@ -1,0 +1,14 @@
+.env
+database-backup.sql
+*.log
+target/
+**/target/
+.idea/
+.vscode/
+
+.postman/
+postman/environments/
+
+docker-compose-before-mysql.yml
+order-service/order-error.txt
+postman/
